@@ -41,6 +41,17 @@
 
 ## 📖 Comprehensive Study Guide & Blueprint
 For a complete breakdown of preparation timelines, domain prioritization, and study strategies:
+
+---
+### More EvolveSkill Study Repositories
+- [AWS Security (SCS-C03) Blueprint](https://github.com/evolveskill4/aws-security-scs-c03-blueprint)
+- [Azure Administrator (AZ-104) Study Guide](https://github.com/evolveskill4/azure-az104-study-guide)
+- [CompTIA Security+ (SY0-701) Prep Notes](https://github.com/evolveskill4/comptia-security-sy0-701-prep-notes)
+- [Cloud Architecture Docs](https://github.com/evolveskill4/cloud-architecture-docs)
+- [IT Certification Study Resources](https://github.com/evolveskill4/it-certification-study-resources)
+- [Pearson VUE OnVUE Exam Checklist](https://github.com/evolveskill4/pearson-vue-onvue-exam-checklist)
+
+
 - **Full Guide:** [How to Pass the CompTIA Security+ Exam on Your First Attempt (2026 Guide)](https://evolveskill4.com/blog/comptia/how-to-pass-comptia-security-plus-first-attempt/)
 - **Category Index:** [EvolveSkill CompTIA Technical Resource Library](https://evolveskill4.com/blog/category/comptia/)
 
