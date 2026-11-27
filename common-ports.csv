@@ -1,0 +1,12 @@
+Port,Protocol,Service,Security_Notes
+20/21,TCP,FTP,Unencrypted file transfer; prefer SFTP or FTPS
+22,TCP,SSH,Encrypted remote shell; use key-based auth
+23,TCP,Telnet,Cleartext remote access; disable in production
+25,TCP,SMTP,Mail transfer; enforce TLS and SPF/DKIM/DMARC
+53,TCP/UDP,DNS,Name resolution; protect with DNSSEC and rate limiting
+80,TCP,HTTP,Unencrypted web traffic; redirect to HTTPS
+123,UDP,NTP,Time sync; critical for logs and certificates
+389/636,TCP,LDAP/LDAPS,Directory services; use LDAPS (636) over TLS
+443,TCP,HTTPS,Encrypted web traffic; enforce strong TLS
+445,TCP,SMB,Windows file sharing; block externally and patch actively
+3389,TCP,RDP,Remote desktop; restrict via VPN or bastion/ZTNA
